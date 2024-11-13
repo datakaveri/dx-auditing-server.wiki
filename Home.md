@@ -3,7 +3,7 @@
 [![Jenkins Coverage](https://img.shields.io/jenkins/coverage/jacoco?jobUrl=https%3A%2F%2Fjenkins.iudx.io%2Fjob%2Fiudx%2520auditing-server%2520(master)%2520pipeline%2F)](https://jenkins.iudx.io/job/iudx%20auditing-server%20(master)%20pipeline/lastBuild/jacoco/)
 
 <p align="center">
-<img src="./cdpg.png" width="300">
+<img src="docs/cdpg.png" width="300">
 </p>
 
 
@@ -31,7 +31,7 @@ This enables data providers to identify which resources are being accessed and b
 - **Streaming Data Logging**: Monitors and logs data consumption for streaming data sources.
 
 # Explanation
-## Understanding Resource Server
+## Understanding Auditing Server
 - The section available [here](./02-Solution-Architecture) explains the components/services used in implementing the Auditing Server
 
 # How To Guide
