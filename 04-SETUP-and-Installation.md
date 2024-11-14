@@ -6,7 +6,7 @@
 This guide provides all necessary steps for installing and configuring the DX Auditing Server to enable auditing of data exchanges.
 
 ## Configuration
-To configure the DX Auditing Server for connection with Immudb, PostgreSQL, and RabbitMQ, refer to [Configurations](./03-Configurations.md) for deployment-specific settings.
+To configure the DX Auditing Server for connection with Immudb, PostgreSQL, and RabbitMQ, refer to [Configurations](./03-Configurations) for deployment-specific settings.
 
 ## Dependencies
 This section outlines the required dependencies and their scope. All dependencies must be met before deploying the DX Auditing Server.
